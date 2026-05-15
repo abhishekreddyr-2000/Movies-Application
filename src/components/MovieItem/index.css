@@ -1,0 +1,38 @@
+.movie-item {
+  list-style-type: none;
+  width: 100%;
+}
+
+.movie-link {
+  text-decoration: none;
+  display: block;
+  width: 100%;
+}
+
+.movie-poster {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.movie-poster:hover {
+  transform: scale(1.04);
+}
+
+/* Tablet */
+
+@media screen and (max-width: 992px) {
+  .movie-poster {
+    height: 220px;
+  }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 576px) {
+  .movie-poster {
+    height: 180px;
+    border-radius: 6px;
+  }
+}

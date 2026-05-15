@@ -1,0 +1,17 @@
+.similar-movie-item {
+  list-style-type: none;
+  width: 180px;
+}
+
+.similar-movie-image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.similar-movie-title {
+  color: #ffffff !important;
+  font-size: 14px;
+  margin-top: 8px;
+  text-align: left;
+  font-family: 'Roboto';
+}

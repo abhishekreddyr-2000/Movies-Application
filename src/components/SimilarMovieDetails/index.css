@@ -1,0 +1,159 @@
+.similar-movies-container {
+  width: 100%;
+  padding: 20px 40px;
+}
+
+.similar-movies-heading {
+  color: #ffffff;
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: left;
+  font-family: 'Roboto';
+}
+
+.similar-movies-list-container {
+  list-style-type: none;
+  padding-left: 0;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.similar-movie-item {
+  list-style-type: none;
+  width: 180px;
+}
+
+.similar-movie-image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.similar-movie-title {
+  color: #ffffff;
+  font-size: 14px;
+  margin-top: 8px;
+  text-align: left;
+  font-family: 'Roboto';
+  line-height: 1.4;
+}
+
+/* Loader */
+
+.loader-container {
+  min-height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Failure View */
+
+.failure-view-container {
+  min-height: 40vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 20px;
+}
+
+.failure-view-img {
+  width: 250px;
+  max-width: 90%;
+  margin-bottom: 20px;
+}
+
+.failure-view-heading {
+  color: #ffffff;
+  font-size: 20px;
+  font-family: 'Roboto';
+  margin-bottom: 16px;
+}
+
+.retry-button {
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-family: 'Roboto';
+  font-size: 14px;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 768px) {
+  .similar-movies-container {
+    padding: 20px;
+  }
+
+  .similar-movies-heading {
+    font-size: 20px;
+  }
+
+  .similar-movies-list-container {
+    gap: 16px;
+  }
+
+  .similar-movie-item {
+    width: 140px;
+  }
+
+  .similar-movie-title {
+    font-size: 13px;
+  }
+
+  .failure-view-img {
+    width: 200px;
+  }
+
+  .failure-view-heading {
+    font-size: 18px;
+  }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 576px) {
+  .similar-movies-container {
+    padding: 16px;
+  }
+
+  .similar-movies-heading {
+    font-size: 18px;
+  }
+
+  .similar-movies-list-container {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .similar-movie-item {
+    width: 120px;
+  }
+
+  .similar-movie-title {
+    font-size: 12px;
+  }
+
+  .failure-view-img {
+    width: 160px;
+  }
+
+  .failure-view-heading {
+    font-size: 16px;
+  }
+
+  .retry-button {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+}
