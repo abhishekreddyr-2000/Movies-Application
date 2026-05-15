@@ -1,46 +1,4 @@
 
-
-## Features
-
-### Authentication
-- Login functionality
-- JWT token storage using cookies
-- Protected routes
-- Logout functionality
-
-### Home Page
-- Random featured movie banner
-- Trending movies section
-- Originals movies section
-- Responsive carousel slider
-
-### Popular Movies
-- Display popular movies
-- Responsive movie cards
-
-### Search Movies
-- Search movies by movie title
-- Dynamic API requests
-- No results view
-- Failure view with retry button
-
-### Movie Details
-- Movie poster/banner
-- Movie title
-- Overview
-- Release date
-- Runtime
-- Rating
-- Genres
-- Audio languages
-
-### Similar Movies
-- More Like This section
-- Related movie suggestions
-
-
-
----
 # Title
  Interactive Movies Application
 
